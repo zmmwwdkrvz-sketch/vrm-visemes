@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Audit and repair the A/I/U/E/O lip-sync expressions of VRM avatars (VRM 0.x and 1.0), with optional Grok mapping."
 readme = "README.md"
 license = { text = "MIT" }
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []
 keywords = ["vrm", "vtuber", "gltf", "lipsync", "viseme", "blendshape", "grok", "xai"]
 classifiers = [

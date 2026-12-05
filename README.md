@@ -67,7 +67,7 @@ pip install git+https://github.com/zmmwwdkrvz-sketch/vrm-visemes
 pip install "vrm-visemes[synth] @ git+https://github.com/zmmwwdkrvz-sketch/vrm-visemes"
 ```
 
-Or from a clone: `pip install -e .` (Python 3.9+).
+Or from a clone: `pip install -e .` (Python 3.10+).
 
 ## Usage
 
